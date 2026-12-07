@@ -34,3 +34,6 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Claude Code instructions stay local, never on GitHub
+CLAUDE.md
